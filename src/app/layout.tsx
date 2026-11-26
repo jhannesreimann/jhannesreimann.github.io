@@ -16,7 +16,7 @@ const sans = Inter({
 export const metadata: Metadata = {
   title: "Jhannes Ernesto Reimann, Security Engineering, HPI",
   description:
-    "MSc Computer Science at HPI (Security Engineering). Building DNS, IoT pentest, therapy search and mail security tools. Potsdam, open to security roles.",
+    "MSc Computer Science at HPI (Security Engineering). Building DNS, IoT pentest, therapy search and mail security tools. Potsdam.",
   metadataBase: new URL("https://jhannesreimann.dev"),
   openGraph: {
     title: "Jhannes Ernesto Reimann, Security Engineering, HPI",

@@ -215,9 +215,6 @@ export default function Page() {
                   </a>
                 </div>
                 <div className="mt-6 flex flex-wrap gap-2 text-[11px] font-mono">
-                  <span className="inline-flex items-center gap-1.5 px-2 py-1 border border-[var(--color-border)] text-[var(--color-ink-2)]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent)] animate-pulse" aria-hidden /> {t.hero_open}
-                  </span>
                   <span className="px-2 py-1 border border-[var(--color-border)] text-[var(--color-ink-3)]">Potsdam, DE</span>
                   <span className="px-2 py-1 border border-[var(--color-border)] text-[var(--color-ink-3)]">{t.hero_msc}</span>
                 </div>
@@ -272,7 +269,7 @@ export default function Page() {
                 <div className="mt-3 grid grid-cols-2 gap-3">
                   <div className="border border-[var(--color-border)] bg-[var(--color-card)] p-3">
                     <div className="text-[10px] font-mono tracking-widest uppercase text-[var(--color-ink-3)]">{t.hero_shipped}</div>
-                    <div className="text-[22px] font-mono font-semibold leading-none mt-1">5</div>
+                    <div className="text-[22px] font-mono font-semibold leading-none mt-1">6</div>
                   </div>
                   <div className="border border-[var(--color-border)] bg-[var(--color-card)] p-3">
                     <div className="text-[10px] font-mono tracking-widest uppercase text-[var(--color-ink-3)]">{t.hero_focus_label}</div>

@@ -27,17 +27,16 @@ export const dict = {
     hero_desc:
       "MSc Computer Science at Hasso Plattner Institute, Security focus. I build tools for problems I actually have: DNS measurements, pocket pentest rigs, therapy search, mail downgrade tests.",
     hero_desc2: "Breaking things to understand them better.",
-    hero_open: "open to security roles",
     hero_msc: "MSc HPI 25 to 27",
     term_title: "jhannes@hpi: ~/now",
     term_live: "live",
-    term_whoami_out: "Jhannes Ernesto Reimann, MSc HPI, SAP working student",
+    term_whoami_out: "Jhannes Ernesto Reimann, MSc HPI, pentesting at HiSolutions",
     term_current_label: "current",
     term_current_val: "MSc Computer Science, HPI, Security Engineering",
     term_current_when: "Apr 2025 to Apr 2027",
     term_work_label: "work",
-    term_work_val: "Working student, SAP Sustainability (GreenToken, SDX)",
-    term_work_when: "Nov 2025 to present, Potsdam, hybrid",
+    term_work_val: "Working student, Pentesting, HiSolutions AG",
+    term_work_when: "Nov 2026 to present, Berlin, hybrid",
     term_stack_label: "stack",
     term_hint: "full timeline below",
     hero_shipped: "featured projects",
@@ -47,9 +46,15 @@ export const dict = {
     education_title: "Education",
     jobs: [
       {
+        role: "Working student, Pentesting",
+        org: "HiSolutions AG, work study",
+        meta: "Nov 2026 to present, Berlin, hybrid",
+        bullets: ["Security consulting in the pentesting team", "Penetration tests and security audits"],
+      },
+      {
         role: "Working student, Sustainability Solutions (GreenToken and SDX)",
         org: "SAP, part time",
-        meta: "Nov 2025 to present, Potsdam, hybrid",
+        meta: "Nov 2025 to Nov 2026, Potsdam, hybrid",
         bullets: ["Support development of Sustainability Solutions"],
       },
       {
@@ -97,7 +102,7 @@ export const dict = {
     projects_title_2: "I actually have.",
     projects_hint: "Keep scrolling. Vertical scroll drives this row sideways.",
     projects_more: "more on github",
-    projects_repos: "17 public repos",
+    projects_repos: "21 public repos",
     projects: [
       {
         kicker: "01, DoH performance, HPI",
@@ -120,7 +125,12 @@ export const dict = {
         alt: "Selftest service guided run, hosted locally",
       },
       {
-        kicker: "05, Accessibility, Ottobock challenge",
+        kicker: "05, Linux desktop, Dux Shell plugin",
+        impact: "Google Quick Share for Linux: send and receive files with Android phones over BLE plus Wi-Fi. No pairing, no cloud.",
+        alt: "Quick Share panel in the Dux Shell bar",
+      },
+      {
+        kicker: "06, Accessibility, Ottobock challenge",
         impact: "Personal obstacle aware routing. HackHPI 2025 Challenge 1 winner.",
         alt: "IncluGo on a phone, obstacle swipe view",
       },
@@ -183,17 +193,16 @@ export const dict = {
     hero_desc:
       "MSc Informatik am Hasso Plattner Institut, Fokus Security. Ich baue Tools für Probleme, die ich selbst habe: DNS Messungen, Pentest Rig für die Tasche, Therapiesuche, Mail Downgrade Tests.",
     hero_desc2: "Systeme testen, um sie zu verstehen.",
-    hero_open: "offen für Security Rollen",
     hero_msc: "MSc HPI 25 bis 27",
     term_title: "jhannes@hpi: ~/now",
     term_live: "live",
-    term_whoami_out: "Jhannes Ernesto Reimann, MSc HPI, Werkstudent bei SAP",
+    term_whoami_out: "Jhannes Ernesto Reimann, MSc HPI, Pentesting bei HiSolutions",
     term_current_label: "aktuell",
     term_current_val: "MSc Informatik, HPI, Security Engineering",
     term_current_when: "Apr 2025 bis Apr 2027",
     term_work_label: "arbeit",
-    term_work_val: "Werkstudent, SAP Sustainability (GreenToken, SDX)",
-    term_work_when: "Nov 2025 bis heute, Potsdam, hybrid",
+    term_work_val: "Werkstudent Pentesting, HiSolutions AG",
+    term_work_when: "Nov 2026 bis heute, Berlin, hybrid",
     term_stack_label: "stack",
     term_hint: "ganze Timeline unten",
     hero_shipped: "ausgewählte Projekte",
@@ -203,9 +212,15 @@ export const dict = {
     education_title: "Ausbildung",
     jobs: [
       {
+        role: "Werkstudent Pentesting",
+        org: "HiSolutions AG, Werkstudium",
+        meta: "Nov 2026 bis heute, Berlin, hybrid",
+        bullets: ["Security Consulting im Pentesting Team", "Penetrationstests und Security Audits"],
+      },
+      {
         role: "Werkstudent, Sustainability Solutions (GreenToken und SDX)",
         org: "SAP, Teilzeit",
-        meta: "Nov 2025 bis heute, Potsdam, hybrid",
+        meta: "Nov 2025 bis Nov 2026, Potsdam, hybrid",
         bullets: ["Unterstützung bei der Entwicklung von Sustainability Solutions"],
       },
       {
@@ -253,7 +268,7 @@ export const dict = {
     projects_title_2: "die ich wirklich habe.",
     projects_hint: "Einfach weiter scrollen. Vertikales Scrollen fährt diese Reihe seitlich.",
     projects_more: "mehr auf github",
-    projects_repos: "17 öffentliche Repos",
+    projects_repos: "21 öffentliche Repos",
     projects: [
       {
         kicker: "01, DoH Performance, HPI",
@@ -276,7 +291,12 @@ export const dict = {
         alt: "Selftest Service, geführter Durchlauf, lokal gehostet",
       },
       {
-        kicker: "05, Barrierefreiheit, Ottobock Challenge",
+        kicker: "05, Linux Desktop, Dux Shell Plugin",
+        impact: "Google Quick Share für Linux: Dateien mit Android Handys senden und empfangen über BLE plus WLAN. Ohne Pairing, ohne Cloud.",
+        alt: "Quick Share Panel in der Dux Shell Leiste",
+      },
+      {
+        kicker: "06, Barrierefreiheit, Ottobock Challenge",
         impact: "Persönliches Hindernis Routing. HackHPI 2025 Challenge 1 Gewinner.",
         alt: "IncluGo auf dem Handy, Hindernis Ansicht",
       },

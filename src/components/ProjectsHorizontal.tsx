@@ -56,6 +56,15 @@ const META: Meta[] = [
     alt: "Selftest service guided run, hosted locally",
   },
   {
+    id: "quickshare",
+    title: "dux-quickshare",
+    stack: ["Rust", "QML", "BLE + mDNS", "Dux Shell"],
+    links: [{ label: "GitHub", href: "https://github.com/jhannesreimann/dux-quickshare" }],
+    image: "/screenshots/dux-quickshare.png",
+    alt: "Quick Share panel in the Dux Shell bar",
+    portrait: true,
+  },
+  {
     id: "inclugo",
     title: "inclu-go, HackHPI 2025 WIN",
     stack: ["TypeScript", "React", "OpenStreetMap"],
@@ -157,7 +166,7 @@ export default function ProjectsHorizontal({
   }
 
   return (
-    <div ref={wrapRef} className="projects-pin" style={{ height: "340vh" }}>
+    <div ref={wrapRef} className="projects-pin" style={{ height: "400vh" }}>
       <div className="projects-sticky">
         <div className="max-w-[1280px] mx-auto w-full px-4 sm:px-6 lg:px-8 pt-10">
           <p className="text-[12px] font-mono text-[var(--color-ink-3)]">{hint}</p>

@@ -28,7 +28,7 @@ Node 20+, pnpm 10.33+.
 Push to `main` — the Actions workflow builds the static export and deploys to GitHub Pages. Live after about 1 minute. No env vars, no secrets.
 
 ## Content sources
-- Projects: `dns-resolver-recommender`, `chonkyflipper`, `therapyalert`, `email-client-selftest-service`, `inclu-go` — screenshots in `public/screenshots/`, chonky case as looping mp4
+- Projects: `dns-resolver-recommender`, `chonkyflipper`, `therapyalert`, `email-client-selftest-service`, `dux-quickshare`, `inclu-go` — screenshots in `public/screenshots/`, chonky case as looping mp4
 - Thesis: DOI `10.25932/publishup-68510` — metrics from repo, not invented
 - Awards: HackHPI 2025 WIN (IncluGo) — trophy photos in `public/awards/`
 
